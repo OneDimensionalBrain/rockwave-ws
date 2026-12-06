@@ -1,0 +1,27 @@
+# colcon build output
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs and debug output
+*.log
+launch.log
+frames*.pdf
+frames*.gv
+
+# Recordings
+*.bag
+*.db3
+*.mcap
+rosbag2_*/
+
+# Backups and editor files
+*.bak
+*.old.*
+.vscode/
+*.swp
+.env

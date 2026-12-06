@@ -1,0 +1,22 @@
+slam_toolbox:
+  ros__parameters:
+    use_sim_time: true
+
+    # frames and topics, matched to your robot
+    odom_frame: odom
+    map_frame: map
+    base_frame: base_footprint
+    scan_topic: /scan
+    mode: mapping
+
+    # sensor and map
+    resolution: 0.05
+    max_laser_range: 12.0
+    min_laser_range: 0.12
+
+    # update behavior
+    minimum_travel_distance: 0.05
+    minimum_travel_heading: 0.1
+    minimum_time_interval: 0.1
+    map_update_interval: 0.5
+    transform_publish_period: 0.02
